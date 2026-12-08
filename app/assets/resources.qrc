@@ -1,0 +1,52 @@
+<RCC>
+  <qresource prefix="image">
+    <file>logo.png</file>
+    <file>logo.ico</file>
+    <file>logo_macOS.png</file>
+    <file>logo_menubar_template.png</file>
+  </qresource>
+  <qresource prefix="res">
+    <file>chrome_extension.crx</file>
+<!--    <file>firefox_extension.xpi</file>-->
+<!--    <file>install_chrome_extension_guidance.png</file>-->
+    <file>install_chrome_extension_guidance.webp</file>
+    <file>completed_task.wav</file>
+<!--    <file>received_info.wav</file>-->
+  </qresource>
+
+  <qresource prefix="i18n">
+    <file alias="lulu.ar_SA.qm">i18n/lulu.ar_SA.qm</file>
+    <file alias="lulu.de_DE.qm">i18n/lulu.de_DE.qm</file>
+    <file alias="lulu.en_US.qm">i18n/lulu.en_US.qm</file>
+    <file alias="lulu.es_ES.qm">i18n/lulu.es_ES.qm</file>
+    <file alias="lulu.fr_FR.qm">i18n/lulu.fr_FR.qm</file>
+    <file alias="lulu.id_ID.qm">i18n/lulu.id_ID.qm</file>
+    <file alias="lulu.it_IT.qm">i18n/lulu.it_IT.qm</file>
+    <file alias="lulu.ja_JP.qm">i18n/lulu.ja_JP.qm</file>
+    <file alias="lulu.ko_KR.qm">i18n/lulu.ko_KR.qm</file>
+    <file alias="lulu.ms_MY.qm">i18n/lulu.ms_MY.qm</file>
+    <file alias="lulu.pt_BR.qm">i18n/lulu.pt_BR.qm</file>
+    <file alias="lulu.ru_RU.qm">i18n/lulu.ru_RU.qm</file>
+    <file alias="lulu.tr_TR.qm">i18n/lulu.tr_TR.qm</file>
+    <file alias="lulu.vi_VN.qm">i18n/lulu.vi_VN.qm</file>
+    <file alias="lulu.zh_CN.qm">i18n/lulu.zh_CN.qm</file>
+    <file alias="lulu.zh_HK.qm">i18n/lulu.zh_HK.qm</file>
+    <file alias="lulu.zh_TW.qm">i18n/lulu.zh_TW.qm</file>
+    <file alias="lulu.ar.qm">i18n/lulu.ar_SA.qm</file>
+    <file alias="lulu.de.qm">i18n/lulu.de_DE.qm</file>
+    <file alias="lulu.en.qm">i18n/lulu.en_US.qm</file>
+    <file alias="lulu.es.qm">i18n/lulu.es_ES.qm</file>
+    <file alias="lulu.fr.qm">i18n/lulu.fr_FR.qm</file>
+    <file alias="lulu.id.qm">i18n/lulu.id_ID.qm</file>
+    <file alias="lulu.it.qm">i18n/lulu.it_IT.qm</file>
+    <file alias="lulu.ja.qm">i18n/lulu.ja_JP.qm</file>
+    <file alias="lulu.ko.qm">i18n/lulu.ko_KR.qm</file>
+    <file alias="lulu.ms.qm">i18n/lulu.ms_MY.qm</file>
+    <file alias="lulu.pt.qm">i18n/lulu.pt_BR.qm</file>
+    <file alias="lulu.ru.qm">i18n/lulu.ru_RU.qm</file>
+    <file alias="lulu.tr.qm">i18n/lulu.tr_TR.qm</file>
+    <file alias="lulu.vi.qm">i18n/lulu.vi_VN.qm</file>
+    <file alias="lulu.zh.qm">i18n/lulu.zh_CN.qm</file>
+    <file alias="lulu.yue.qm">i18n/lulu.zh_HK.qm</file>
+  </qresource>
+</RCC>

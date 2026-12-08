@@ -1,0 +1,13 @@
+{
+  "app": {
+    "version": "1.0.0",
+    "patches": {},
+    "full": {
+      "Windows-x86_64": {
+        "file": "LULU-Downloader-v1.0.0-Windows-x86_64.zip",
+        "sha256": ""
+      }
+    }
+  },
+  "packs": {}
+}

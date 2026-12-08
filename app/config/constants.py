@@ -1,0 +1,13 @@
+YEAR = 2026
+AUTHOR = "n00bZer0"
+VERSION = "1.0.0"
+BUILD_VERSION = VERSION.split("-")[0]
+DESKTOP_ID = "com.lulu.downloader"
+DESKTOP_OBJECT_PATH = "/" + DESKTOP_ID.replace(".", "/")
+LATEST_EXTENSION_VERSION = "2.4.1"
+AUTHOR_URL = "https://github.com/n00bZer0"
+DONATE_URL = "https://github.com/n00bZer0/LULU-Downloader"
+FEEDBACK_URL = "https://github.com/n00bZer0/LULU-Downloader/issues"
+FIREFOX_ADDONS_URL = "https://addons.mozilla.org/firefox/addon/lulu-downloader-for-browser/"
+EDGE_ADDONS_URL = "https://github.com/n00bZer0/LULU-Downloader"
+CHROME_WEBSTORE_URL = "https://github.com/n00bZer0/LULU-Downloader"
